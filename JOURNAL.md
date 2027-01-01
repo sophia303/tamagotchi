@@ -1,12 +1,19 @@
-title: "Your Project Name"
-github: "your repo"
-description: "Describe your project in a short sentence!"
-created_at: "2026-03-20"
+# Project: Tamagotchi
+description: "making a tamagotchi, i tried to properly journal time but it might be a bit iffy bc i spent some time trying to note parts of the uplink tamagotchi guide to edit and helping club members trouble shoot!"
 
-# June 8th: <journal entry title!>
+# Dec 20: started project
 
-<the actual journal content! what you did, some interesting findings, etc.>
+made github, initial commit, started making a new project in kicad, but ran into issues with importing. Found that your file had to be in a folder called .pretty for importing footprints into kicad.
 
-<at least 1 picture of where you're currently at! the more the better>
+<no picture lol>
 
-**Total time spent: 2h**
+**Total time spent: 30 minutes**
+
+
+# Jan 1: figured out importing
+
+imported everything into kicad, quit afterwards bc my computer crashed bc of a fan error lol
+
+<no picture>
+
+**Total time spent: 30 minutes**
